@@ -26,7 +26,7 @@ services:
       - ts-koito-collage
     environment:
       - TZ=America/Recife
-      - BIND_ADDR=127.0.0.1:8080
+      - BIND_ADDR=127.0.0.1:8380
       - KOITO_URL=http://192.168.1.21:4110
       - CACHE_DIR=/data/cache
       - CACHE_TTL_SECS=1800
